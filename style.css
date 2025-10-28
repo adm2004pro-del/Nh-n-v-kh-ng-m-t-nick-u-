@@ -1,0 +1,95 @@
+body {
+    /* Thiết lập nền sinh nhật rực rỡ */
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Font chữ vui nhộn */
+    background: linear-gradient(to right, #ff7e5f, #feb47b); /* Nền gradient cam/hồng */
+    text-align: center;
+    color: #fff; 
+    overflow: hidden; 
+    position: relative; 
+}
+
+/* KHỐI CHÍNH CHỨA MÃ QR VÀ NỘI DUNG */
+.qr-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Nền trắng hơi trong suốt */
+    padding: 30px 40px;
+    border-radius: 20px; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+    max-width: 400px; 
+    color: #333; /* Màu chữ mặc định trong container */
+    border: 5px dashed #ffd700; /* Viền nét đứt màu vàng gold */
+    position: relative;
+    z-index: 1; 
+    /* Hiệu ứng hiện ra */
+    animation: popIn 1s ease-out forwards; 
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    80% { transform: scale(1.05); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+/* TIÊU ĐỀ LỚN (Chúc Mừng Sinh Nhật Hà Tép) */
+h1 {
+    color: #e74c3c; /* Màu đỏ tươi */
+    font-size: 2.5em; 
+    margin-bottom: 25px; /* Tăng khoảng cách dưới để bù cho việc xóa h2 */
+    text-shadow: 2px 2px #f9f9f9; 
+}
+
+/* DÒNG THÔNG BÁO DEV CỦA BẠN */
+.dev-message {
+    color: #2c3e50; /* Màu chữ đậm */
+    font-size: 1.1em;
+    font-weight: bold; 
+    font-style: italic; /* Thêm kiểu nghiêng nhẹ */
+    margin-bottom: 30px; /* Tăng khoảng cách dưới mã QR */
+    padding: 10px;
+    background-color: #ecf0f1; /* Nền xám nhạt cho đoạn chữ nổi bật */
+    border-radius: 5px;
+}
+
+/* HÌNH ẢNH MÃ QR */
+img {
+    max-width: 250px; 
+    height: auto;
+    border: 8px solid #3498db; /* Viền màu xanh dương rực rỡ */
+    border-radius: 15px; 
+    display: block;
+    margin: 0 auto 30px auto; /* Tăng khoảng cách dưới ảnh */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* LỜI CHÚC CUỐI (Chúc bạn một tuổi mới...) */
+.small-text {
+    font-size: 1em;
+    color: #7f8c8d; 
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+
+/* Tùy chọn: Hiệu ứng kim tuyến cơ bản (Confetti) */
+/* Cần thêm <div class="confetti"></div> vào body trong HTML để thấy hiệu ứng này */
+.confetti {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: #ff00ff;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: fall 5s infinite linear;
+    z-index: -1; 
+    box-shadow: 0 0 5px #ff00ff;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100px) rotate(0deg); opacity: 0; }
+    20% { opacity: 0.7; }
+    100% { transform: translateY(calc(100vh + 100px)) rotate(720deg); opacity: 0; }
+}
